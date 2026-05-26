@@ -26,6 +26,12 @@ while True:
 
         case 3:
             # Ejercicio 3: Conversión de metros a pulgadas
+            num1 = float(input("Ingrese la cantidad a convertir: "))
+            metros = 0.0254
+
+            resultado = num1 / metros
+
+            print(f"{resultado:.2f} pulgadas")
             pass
 
         case 4:
