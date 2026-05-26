@@ -34,6 +34,9 @@ while True:
 
         case 5:
             # Ejercicio 5: Descuento e IVA
+            a =float(input("ingrese la cantidad del producto: "))
+            producto= (a / 0.20)*0.15
+            print("este es tu total a pagar: ", producto )
             pass
 
         case 6:
