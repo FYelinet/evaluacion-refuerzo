@@ -22,6 +22,10 @@ while True:
 
         case 2:
             # Ejercicio 2: Sueldo semanal
+            horastrabajadas=float(input("ingrese sus horas trabajadas de la semana:"))
+            pagoporhora=float(input("introduce tu pago por hora:"))
+            suedosemanal=horastrabajadas*pagoporhora
+            print("El sueldo semanal del trabajador es: ", suedosemanal)
             pass
 
         case 3:
